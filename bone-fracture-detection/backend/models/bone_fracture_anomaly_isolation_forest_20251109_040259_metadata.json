@@ -1,0 +1,29 @@
+{
+  "model_name": "isolation_forest",
+  "model_type": "anomaly_detection",
+  "saved_at": "2025-11-09T04:02:59.738602",
+  "training_history": [
+    {
+      "timestamp": "2025-11-09T04:02:59.736313",
+      "num_samples": 4480,
+      "results": {
+        "isolation_forest": {
+          "anomaly_rate": 0.10016741071428571,
+          "score_mean": -0.4387325487257558,
+          "score_std": 0.03783338600974647
+        },
+        "one_class_svm": {
+          "anomaly_rate": 0.10239955357142858,
+          "score_mean": 23.910100867210673,
+          "score_std": 4.2655987015078685
+        },
+        "elliptic_envelope": {
+          "anomaly_rate": 0.10016741071428571,
+          "score_mean": -2486.1510743676467,
+          "score_std": 8887.152012406565
+        }
+      },
+      "best_model": "isolation_forest"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+
+# ML Models
+backend/models/*.keras
+backend/models/*.pkl
+backend/models/*_meta.pkl
+
+# Results
+results/
+
+# Environment
+.env
